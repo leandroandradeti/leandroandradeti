@@ -47,54 +47,6 @@ Integração entre sistemas - Arquitetura de aplicações escaláveis
 
 ------------------------------------------------------------------------
 
-## 💻 Projetos
-
-### Builder Tools
-
-Sistema web para gestão de locação de ferramentas e equipamentos.
-
--   Gestão de ferramentas e equipamentos.
--   Controle de locações e contratos.
--   Gestão operacional e financeira.
--   Desenvolvimento Full Stack.
--   Estruturação de APIs e regras de negócio.
-
-**Tecnologias:**
-
-`Node.js` `NestJS` `React` `PostgreSQL` `Docker`
-
-### Image Classifier
-
-Aplicação de classificação de imagens utilizando técnicas de Machine
-Learning.
-
--   Processamento e classificação de imagens.
--   Implementação de modelos de Machine Learning.
--   Interface para interação e visualização dos resultados.
-
-**Tecnologias:**
-
-`Python` `TensorFlow` `Keras` `Streamlit`
-
-### Chamados TI
-
-Aplicação Full Stack para gestão de chamados e ativos de Tecnologia da
-Informação.
-
--   Gestão de chamados e ativos de TI.
--   Controle de SLA e níveis de atendimento.
--   Autenticação e autorização com JWT e RBAC.
--   Auditoria e rastreabilidade de operações.
--   Base de conhecimento.
--   API REST para integração entre serviços.
-
-**Tecnologias:**
-
-`Node.js` `Express` `React` `PostgreSQL` `Sequelize` `JWT` `Material UI`
-`Zustand` `React Query`
-
-------------------------------------------------------------------------
-
 ## 🤖 Inteligência Artificial e Automação
 
 Atuação na implementação de soluções utilizando Inteligência Artificial
