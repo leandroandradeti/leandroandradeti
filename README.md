@@ -58,6 +58,4 @@ Developing scalable software solutions and integrating artificial intelligence i
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Leandro%20Andrade-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/leandroandradeti/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-leandroandradeti-181717?style=for-the-badge&logo=github)](https://github.com/leandroandradeti)
-
 **Software • Architecture • AI • Integration • Automation • Infrastructure**
