@@ -4,58 +4,87 @@
 
 IT professional focused on **Software Architecture, Full Stack Development, Artificial Intelligence (AI/LLMs), Systems Integration, Process Automation, and IT Infrastructure**.
 
-Experienced in developing web applications, designing REST APIs, modeling relational databases, and implementing intelligent solutions using local AI models with **Ollama**.
+Experienced in developing web applications, designing REST APIs, integrating enterprise systems, modeling databases, and implementing AI-powered solutions using local language models with **Ollama**.
 
-Also experienced in corporate IT environments, infrastructure administration, enterprise systems, technology management, and process improvement.
-
-Focused on building secure, scalable, maintainable, and integrated technology solutions aligned with business needs.
+Combining software engineering, architecture, automation, and IT infrastructure to build secure, scalable, maintainable, and business-oriented technology solutions.
 
 ---
 
-## 🚀 Technical Skills
+## 🚀 Technical Skills & Technology Stack
 
-### Software Architecture & Engineering
+### 🏗️ Software Architecture & Engineering
 - Software Architecture & System Design
 - Clean Architecture
 - SOLID Principles
 - Design Patterns
-- REST API Design
+- RESTful API Design
 - Systems Integration
 - JWT Authentication
 - Role-Based Access Control (RBAC)
 - Webhooks
 - Scalable Application Architecture
 
-### Backend Development
-- Node.js, NestJS, Express.js
-- Python, FastAPI
+### 💻 Backend Development
+
+**Languages**
+- JavaScript
+- TypeScript
+- Python
+- C#
 - PHP
-- JavaScript, TypeScript
+- Java
 
-### Frontend Development
-- React, Next.js, Angular
+**Frameworks**
+- Node.js Ecosystem: NestJS, Express.js, Fastify
+- Python: Django, FastAPI, Flask
+- .NET: ASP.NET Core
+- PHP: Laravel
+- Java: Spring Boot
+
+### 🎨 Frontend Development
+
+**Frameworks & Libraries**
+- React
+- Next.js
+- Angular
+- Vue.js
+
+**UI Frameworks & Styling**
+- Bootstrap
+- Material UI (MUI)
 - Tailwind CSS
-- Material UI
-- Responsive Web Development
+- Vuetify
 
-### Databases & Data Management
-- PostgreSQL, MySQL, MariaDB, SQLite
-- TypeORM, Sequelize
+### 🖥️ Desktop Development
+- Electron
+- Windows Forms
+
+### 🗄️ Databases & Data Management
+- PostgreSQL
+- MySQL
+- MariaDB
+- SQLite
+- TypeORM
+- Sequelize
 - Database Modeling
 - SQL
 - Database Administration
 
-### Artificial Intelligence & Automation
+### 🤖 Artificial Intelligence & Machine Learning
 - Artificial Intelligence (AI)
 - Large Language Models (LLMs)
 - Ollama & Local AI Models
 - AI Integration with REST APIs
-- TensorFlow & Keras
+- TensorFlow
+- PyTorch
+- Keras
 - Machine Learning
+- Deep Learning
+- Streamlit
 - Intelligent Process Automation
 - AI-Powered Business Solutions
 
-### DevOps & Infrastructure
+### ⚙️ DevOps & Infrastructure
 - Docker
 - Kubernetes
 - GitHub Actions
@@ -66,7 +95,7 @@ Focused on building secure, scalable, maintainable, and integrated technology so
 - Environment Configuration
 - Infrastructure Management
 
-### IT Infrastructure & Enterprise Systems
+### 🖧 IT Infrastructure & Enterprise Systems
 - Windows Server
 - Active Directory
 - Microsoft 365
@@ -78,14 +107,14 @@ Focused on building secure, scalable, maintainable, and integrated technology so
 - ERP & SAP Systems
 - Virtualization
 
-### Automation & Logistics Technology
+### 📦 Automation & Logistics Technology
 - RFID Technology
 - Product Tracking & Traceability
 - Barcode & QR Code Systems
 - Zebra Data Collection Devices
 - Logistics Process Automation
 
-### Version Control & Development Practices
+### 🔀 Version Control & Development Practices
 - Git & GitHub
 - Version Control
 - Branching, Merging & Pull Requests
@@ -100,25 +129,27 @@ Focused on building secure, scalable, maintainable, and integrated technology so
 Developing and integrating AI-powered solutions to optimize business processes, automate workflows, and improve communication between enterprise systems.
 
 - Configuration and deployment of local AI models using Ollama.
-- LLM integration with REST APIs and enterprise systems.
+- LLM integration with REST APIs and enterprise applications.
 - Intelligent response and workflow automation.
 - Communication between applications, APIs, and AI models.
 - Information processing, organization, and retrieval.
 - AI applications for operational and business processes.
+- Integration of AI capabilities into existing software solutions.
 
 ---
 
 ## 🏗️ Software Engineering & Architecture
 
-Focused on developing Full Stack applications and designing software solutions with an emphasis on maintainability, organization, and scalability.
+Focused on designing and developing Full Stack applications with an emphasis on maintainability, organization, scalability, and security.
 
 - Full Stack web application development.
 - REST API development and integration.
 - Software architecture and application design.
 - Database modeling and relational database integration.
-- Authentication and access control implementation.
-- Software engineering best practices.
+- Authentication and authorization implementation.
+- Application modularization and code organization.
 - Integration between platforms and enterprise systems.
+- Software engineering best practices.
 
 ---
 
