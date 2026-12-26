@@ -38,7 +38,7 @@ Experienced in building web applications, REST APIs, enterprise integrations, an
 
 Developing scalable software solutions and integrating artificial intelligence into business processes.
 
-- Local AI models and LLM integration using Ollama.
+- Local AI models and LLM integration.
 - REST API development and enterprise systems integration.
 - Full Stack application development.
 - Workflow and business process automation.
