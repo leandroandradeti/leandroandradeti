@@ -1,87 +1,147 @@
 # Leandro Andrade
 
-# Full Stack Developer
+### Software Architecture | Full Stack Development | Artificial Intelligence | Systems Integration
 
-**Software Architecture \| AI Automation \| Systems Integration \|
-DevOps**
+IT professional focused on **Software Architecture, Full Stack Development, Artificial Intelligence (AI/LLMs), Systems Integration, Process Automation, and IT Infrastructure**.
 
-Desenvolvimento de aplicações, arquitetura de software, integração de
-sistemas, APIs, inteligência artificial e automação de processos
-empresariais.
+Experienced in developing web applications, designing REST APIs, modeling relational databases, and implementing intelligent solutions using local AI models with **Ollama**.
 
-Atuação no desenvolvimento de soluções web, construção de APIs REST,
-integração entre plataformas e implementação de inteligência artificial
-utilizando modelos locais com **Ollama**, automatizando respostas,
-fluxos de trabalho e processos operacionais.
+Also experienced in corporate IT environments, infrastructure administration, enterprise systems, technology management, and process improvement.
 
-Foco em arquitetura de software, boas práticas de desenvolvimento,
-escalabilidade, segurança e eficiência tecnológica.
+Focused on building secure, scalable, maintainable, and integrated technology solutions aligned with business needs.
 
-------------------------------------------------------------------------
+---
 
-## 🚀 Principais tecnologias
+## 🚀 Technical Skills
 
-**Backend** - Node.js, NestJS, Express - PHP - Python, FastAPI
+### Software Architecture & Engineering
+- Software Architecture & System Design
+- Clean Architecture
+- SOLID Principles
+- Design Patterns
+- REST API Design
+- Systems Integration
+- JWT Authentication
+- Role-Based Access Control (RBAC)
+- Webhooks
+- Scalable Application Architecture
 
-**Frontend** - React, Next.js, Angular - JavaScript, TypeScript -
-Tailwind CSS, Material UI
+### Backend Development
+- Node.js, NestJS, Express.js
+- Python, FastAPI
+- PHP
+- JavaScript, TypeScript
 
-**Databases** - PostgreSQL, MySQL, MariaDB, SQLite - Sequelize -
-phpMyAdmin - Modelagem e administração de bancos de dados
+### Frontend Development
+- React, Next.js, Angular
+- Tailwind CSS
+- Material UI
+- Responsive Web Development
 
-**Artificial Intelligence & Automation** - Ollama - LLMs (Large Language
-Models) - TensorFlow, Keras - Integração de modelos locais de IA -
-Automação de respostas e processos - Integração de IA com APIs e
-sistemas empresariais
+### Databases & Data Management
+- PostgreSQL, MySQL, MariaDB, SQLite
+- TypeORM, Sequelize
+- Database Modeling
+- SQL
+- Database Administration
 
-**DevOps & Infrastructure** - Docker - Kubernetes - XAMPP - Linux,
-Windows - GitHub Actions - CI/CD - Deploy e gerenciamento de
-aplicações - Configuração de ambientes e infraestrutura
+### Artificial Intelligence & Automation
+- Artificial Intelligence (AI)
+- Large Language Models (LLMs)
+- Ollama & Local AI Models
+- AI Integration with REST APIs
+- TensorFlow & Keras
+- Machine Learning
+- Intelligent Process Automation
+- AI-Powered Business Solutions
 
-**Version Control** - Git - GitHub - Versionamento de código - Branches,
-Merge e Pull Requests
+### DevOps & Infrastructure
+- Docker
+- Kubernetes
+- GitHub Actions
+- CI/CD
+- Application Deployment
+- Linux & Windows
+- XAMPP
+- Environment Configuration
+- Infrastructure Management
 
-**Software Architecture & Integration** - Clean Architecture - SOLID
-Principles - REST APIs - JWT Authentication - RBAC - Webhooks -
-Integração entre sistemas - Arquitetura de aplicações escaláveis
+### IT Infrastructure & Enterprise Systems
+- Windows Server
+- Active Directory
+- Microsoft 365
+- Network Administration
+- Server Administration
+- Backup Management
+- IT Service Management (ITSM)
+- IT Asset Management (ITAM)
+- ERP & SAP Systems
+- Virtualization
 
-------------------------------------------------------------------------
+### Automation & Logistics Technology
+- RFID Technology
+- Product Tracking & Traceability
+- Barcode & QR Code Systems
+- Zebra Data Collection Devices
+- Logistics Process Automation
 
-## 🤖 Inteligência Artificial e Automação
+### Version Control & Development Practices
+- Git & GitHub
+- Version Control
+- Branching, Merging & Pull Requests
+- Software Documentation
+- Agile Methodologies
+- Software Development Lifecycle (SDLC)
 
-Atuação na implementação de soluções utilizando Inteligência Artificial
-para otimização de processos e integração de sistemas.
+---
 
--   Configuração e utilização de modelos locais com Ollama.
--   Automação inteligente de respostas.
--   Integração de LLMs com APIs REST.
--   Comunicação entre sistemas e modelos de IA.
--   Automação de processos empresariais.
--   Desenvolvimento de soluções para processamento e organização de
-    informações.
+## 🤖 Artificial Intelligence & Systems Integration
 
-------------------------------------------------------------------------
+Developing and integrating AI-powered solutions to optimize business processes, automate workflows, and improve communication between enterprise systems.
 
-## 🎓 Formação Acadêmica
+- Configuration and deployment of local AI models using Ollama.
+- LLM integration with REST APIs and enterprise systems.
+- Intelligent response and workflow automation.
+- Communication between applications, APIs, and AI models.
+- Information processing, organization, and retrieval.
+- AI applications for operational and business processes.
 
-**Pós-graduado em Arquitetura de Software --- Lato Sensu**\
-FACENS \| 2026
+---
 
-**Graduado em Gestão da Tecnologia da Informação**\
-FACENS \| 2024
+## 🏗️ Software Engineering & Architecture
 
-------------------------------------------------------------------------
+Focused on developing Full Stack applications and designing software solutions with an emphasis on maintainability, organization, and scalability.
 
-## 🔗 Conecte-se comigo
+- Full Stack web application development.
+- REST API development and integration.
+- Software architecture and application design.
+- Database modeling and relational database integration.
+- Authentication and access control implementation.
+- Software engineering best practices.
+- Integration between platforms and enterprise systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leandro%20Andrade-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/leandroandradeti)
+---
 
-------------------------------------------------------------------------
+## 🎓 Education
 
-### 💡 Objetivo profissional
+**Postgraduate Degree in Software Architecture — Lato Sensu**  
+FACENS | 2026
 
-Desenvolver soluções tecnológicas que conectem software, inteligência
-artificial e automação, transformando necessidades de negócio em
-aplicações eficientes, integradas e escaláveis.
+**Bachelor's Degree in Information Technology Management**  
+FACENS | 2024
 
-**Software • Architecture • Integration • Automation • AI**
+---
+
+## 🔗 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leandro%20Andrade-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/leandroandradeti/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-leandroandradeti-181717?style=for-the-badge&logo=github)](https://github.com/leandroandradeti)
+
+---
+
+## 💡 Professional Objective
+
+Building technology solutions that connect **Software Architecture, Artificial Intelligence, Systems Integration, and Automation**, transforming business requirements into efficient, secure, and scalable applications.
+
+**Software • Architecture • AI • Integration • Automation • Infrastructure**
