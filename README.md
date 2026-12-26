@@ -4,7 +4,7 @@
 
 IT professional focused on Software Architecture, Full Stack Development, Artificial Intelligence, Systems Integration, and IT Infrastructure.
 
-Experienced in building web applications, REST APIs, enterprise integrations, and AI-powered solutions using local LLMs with Ollama.
+Experienced in building web applications, REST APIs, enterprise integrations, and AI-powered solutions using local LLMs.
 
 ---
 
